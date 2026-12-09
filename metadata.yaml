@@ -1,0 +1,6 @@
+name: astrbot_plugin_rtc_call
+display_name: 群语音通话
+desc: 管理员在群里 @机器人 说「发起通话」/「结束通话」，即可发起或结束 QQ 群语音通话
+version: v1.2.0
+author: dafeiyu
+repo: ""
